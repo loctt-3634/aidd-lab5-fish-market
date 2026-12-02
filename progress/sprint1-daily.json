@@ -1,0 +1,96 @@
+{
+ "committedSWP": 68,
+ "rows": [
+  {
+   "day": "start",
+   "remaining": 68,
+   "ideal": 68
+  },
+  {
+   "day": "12/07",
+   "remaining": 68,
+   "ideal": 61.2,
+   "done": []
+  },
+  {
+   "day": "12/08",
+   "remaining": 66,
+   "ideal": 54.4,
+   "done": [
+    13,
+    9
+   ]
+  },
+  {
+   "day": "12/09",
+   "remaining": 63,
+   "ideal": 47.6,
+   "done": [
+    49,
+    50,
+    65
+   ]
+  },
+  {
+   "day": "12/10",
+   "remaining": 59,
+   "ideal": 40.8,
+   "done": [
+    3
+   ]
+  },
+  {
+   "day": "12/11",
+   "remaining": 51,
+   "ideal": 34.0,
+   "done": [
+    7,
+    47
+   ]
+  },
+  {
+   "day": "12/14",
+   "remaining": 45,
+   "ideal": 27.2,
+   "done": [
+    4,
+    60
+   ]
+  },
+  {
+   "day": "12/15",
+   "remaining": 39,
+   "ideal": 20.4,
+   "done": [
+    5
+   ]
+  },
+  {
+   "day": "12/16",
+   "remaining": 33,
+   "ideal": 13.6,
+   "done": [
+    23,
+    51
+   ]
+  },
+  {
+   "day": "12/17",
+   "remaining": 25,
+   "ideal": 6.8,
+   "done": [
+    6,
+    48
+   ]
+  },
+  {
+   "day": "12/18",
+   "remaining": 14,
+   "ideal": 0.0,
+   "done": [
+    8,
+    20
+   ]
+  }
+ ]
+}

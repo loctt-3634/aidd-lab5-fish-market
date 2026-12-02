@@ -1,0 +1,143 @@
+{
+ "number": 2,
+ "id": "PVT_kwHODT44z84BuLJz",
+ "url": "https://github.com/users/loctt-3634/projects/2",
+ "fields": {
+  "Title": {
+   "id": "PVTF_lAHODT44z84BuLJzzhsQ5xE"
+  },
+  "Assignees": {
+   "id": "PVTF_lAHODT44z84BuLJzzhsQ5xI"
+  },
+  "Status": {
+   "id": "PVTSSF_lAHODT44z84BuLJzzhsQ5xM",
+   "options": {
+    "Todo": "34bc9689",
+    "In Progress": "0ad0b939",
+    "In Review": "898d781f",
+    "Blocked": "f6c14eb3",
+    "Done": "6c8dd59e"
+   }
+  },
+  "Labels": {
+   "id": "PVTF_lAHODT44z84BuLJzzhsQ5xQ"
+  },
+  "Linked pull requests": {
+   "id": "PVTF_lAHODT44z84BuLJzzhsQ5xU"
+  },
+  "Milestone": {
+   "id": "PVTF_lAHODT44z84BuLJzzhsQ5xY"
+  },
+  "Repository": {
+   "id": "PVTF_lAHODT44z84BuLJzzhsQ5xc"
+  },
+  "Reviewers": {
+   "id": "PVTF_lAHODT44z84BuLJzzhsQ5xk"
+  },
+  "Parent issue": {
+   "id": "PVTF_lAHODT44z84BuLJzzhsQ5xo"
+  },
+  "Sub-issues progress": {
+   "id": "PVTF_lAHODT44z84BuLJzzhsQ5xs"
+  },
+  "Created": {
+   "id": "PVTF_lAHODT44z84BuLJzzhsQ5xw"
+  },
+  "Updated": {
+   "id": "PVTF_lAHODT44z84BuLJzzhsQ5x0"
+  },
+  "Closed": {
+   "id": "PVTF_lAHODT44z84BuLJzzhsQ5x4"
+  },
+  "SWP": {
+   "id": "PVTF_lAHODT44z84BuLJzzhsQ50k"
+  },
+  "Giờ ước lượng": {
+   "id": "PVTF_lAHODT44z84BuLJzzhsQ51g"
+  },
+  "Phụ trách (giả định)": {
+   "id": "PVTSSF_lAHODT44z84BuLJzzhsQ52c",
+   "options": {
+    "PL": "8b11d8c1",
+    "BE-1": "ceffc32f",
+    "BE-2": "4514dbfd",
+    "FE-1": "b9d1cbc5",
+    "QA-1": "a69ccb20"
+   }
+  },
+  "Iteration": {
+   "id": "PVTIF_lAHODT44z84BuLJzzhsQ52g",
+   "iterations": {
+    "Sprint 1": "f9d0874a",
+    "Sprint 2": "e4535370"
+   }
+  }
+ },
+ "items": {
+  "E1": "PVTI_lAHODT44z84BuLJzzhNm0e8",
+  "E1-1": "PVTI_lAHODT44z84BuLJzzhNm0g4",
+  "E1-1a": "PVTI_lAHODT44z84BuLJzzhNm0iY",
+  "E1-1b": "PVTI_lAHODT44z84BuLJzzhNm0i0",
+  "E1-2": "PVTI_lAHODT44z84BuLJzzhNm0hU",
+  "E1-3": "PVTI_lAHODT44z84BuLJzzhNm0iA",
+  "E1-4": "PVTI_lAHODT44z84BuLJzzhNm0iM",
+  "E1-5": "PVTI_lAHODT44z84BuLJzzhNm0ik",
+  "E1-6": "PVTI_lAHODT44z84BuLJzzhNm0jI",
+  "E1-7": "PVTI_lAHODT44z84BuLJzzhNm0jg",
+  "E1-8": "PVTI_lAHODT44z84BuLJzzhNm0kA",
+  "E2": "PVTI_lAHODT44z84BuLJzzhNm08Y",
+  "E2-1": "PVTI_lAHODT44z84BuLJzzhNm0-Q",
+  "E2-2": "PVTI_lAHODT44z84BuLJzzhNm0-k",
+  "E2-3": "PVTI_lAHODT44z84BuLJzzhNm0_M",
+  "E2-4": "PVTI_lAHODT44z84BuLJzzhNm0_k",
+  "E2-5": "PVTI_lAHODT44z84BuLJzzhNm0_8",
+  "E3": "PVTI_lAHODT44z84BuLJzzhNm1JM",
+  "E3-1": "PVTI_lAHODT44z84BuLJzzhNm1MM",
+  "E3-1a": "PVTI_lAHODT44z84BuLJzzhNm1NM",
+  "E3-1b": "PVTI_lAHODT44z84BuLJzzhNm1N0",
+  "E3-1c": "PVTI_lAHODT44z84BuLJzzhNm1Oc",
+  "E3-2": "PVTI_lAHODT44z84BuLJzzhNm1Mc",
+  "E3-3": "PVTI_lAHODT44z84BuLJzzhNm1Mo",
+  "E3-4": "PVTI_lAHODT44z84BuLJzzhNm1M4",
+  "E3-5": "PVTI_lAHODT44z84BuLJzzhNm1No",
+  "E4": "PVTI_lAHODT44z84BuLJzzhNm1tg",
+  "E4-1": "PVTI_lAHODT44z84BuLJzzhNm1v8",
+  "E4-2": "PVTI_lAHODT44z84BuLJzzhNm1wU",
+  "E4-3": "PVTI_lAHODT44z84BuLJzzhNm1w0",
+  "E5": "PVTI_lAHODT44z84BuLJzzhNm2tI",
+  "E5-1": "PVTI_lAHODT44z84BuLJzzhNm2vk",
+  "E5-2": "PVTI_lAHODT44z84BuLJzzhNm2wE",
+  "E5-3": "PVTI_lAHODT44z84BuLJzzhNm2wk",
+  "E5-4": "PVTI_lAHODT44z84BuLJzzhNm2xI",
+  "E5-5": "PVTI_lAHODT44z84BuLJzzhNm2xc",
+  "E5-6": "PVTI_lAHODT44z84BuLJzzhNm2xw",
+  "E6": "PVTI_lAHODT44z84BuLJzzhNm3Lw",
+  "E6-1": "PVTI_lAHODT44z84BuLJzzhNm3Ms",
+  "E6-2": "PVTI_lAHODT44z84BuLJzzhNm3NM",
+  "E6-2a": "PVTI_lAHODT44z84BuLJzzhNm3Po",
+  "E6-2b": "PVTI_lAHODT44z84BuLJzzhNm3QE",
+  "E6-3": "PVTI_lAHODT44z84BuLJzzhNm3Nc",
+  "E6-4": "PVTI_lAHODT44z84BuLJzzhNm3N8",
+  "E6-5": "PVTI_lAHODT44z84BuLJzzhNm3Og",
+  "E7": "PVTI_lAHODT44z84BuLJzzhNm3jE",
+  "E7-1": "PVTI_lAHODT44z84BuLJzzhNm3k8",
+  "E7-2": "PVTI_lAHODT44z84BuLJzzhNm3lU",
+  "E7-3": "PVTI_lAHODT44z84BuLJzzhNm3ls",
+  "E7-4": "PVTI_lAHODT44z84BuLJzzhNm3mY",
+  "E7-5": "PVTI_lAHODT44z84BuLJzzhNm3nA",
+  "E7-6": "PVTI_lAHODT44z84BuLJzzhNm3nM",
+  "E7-7": "PVTI_lAHODT44z84BuLJzzhNm3nk",
+  "E7-8": "PVTI_lAHODT44z84BuLJzzhNm3oE",
+  "E7-8a": "PVTI_lAHODT44z84BuLJzzhNm3qQ",
+  "E7-8b": "PVTI_lAHODT44z84BuLJzzhNm3qc",
+  "E7-9": "PVTI_lAHODT44z84BuLJzzhNm3ok",
+  "E7-10": "PVTI_lAHODT44z84BuLJzzhNm3pU",
+  "E8": "PVTI_lAHODT44z84BuLJzzhNm4II",
+  "E8-1": "PVTI_lAHODT44z84BuLJzzhNm4KA",
+  "E8-2": "PVTI_lAHODT44z84BuLJzzhNm4KY",
+  "E8-3": "PVTI_lAHODT44z84BuLJzzhNm4Ks",
+  "E8-4": "PVTI_lAHODT44z84BuLJzzhNm4K8",
+  "E8-5": "PVTI_lAHODT44z84BuLJzzhNm4LQ",
+  "E8-6": "PVTI_lAHODT44z84BuLJzzhNm4MI"
+ }
+}
